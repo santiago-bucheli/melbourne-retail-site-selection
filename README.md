@@ -18,6 +18,10 @@ En este proyecto se analizan **456.829 registros horarios de sensores peatonales
 * Identificación de **2 zonas comerciales independientes** óptimas (*Spencer St-Collins St* y el eje *Collins St-Swanston St*) que maximizan la ratio de peatones por competidor directo.
 * Extracción de direcciones postales exactas de locales vacíos a menos de 31 metros de los nodos ganadores.
 
+<p align="center">
+  <img src="./mapa_top3_melbourne.png" alt="Mapa Top 3 Zonas Comerciales en Melbourne" width="85%" />
+</p>
+
 ## 💻 Tech Stack
 * **Lenguaje:** Python 3
 * **Librerías:** `scikit-learn`, `pandas`, `numpy`, `matplotlib`, `seaborn`, `folium`
